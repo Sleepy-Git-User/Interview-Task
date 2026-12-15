@@ -1,0 +1,10 @@
+[
+  {"sku": "BC-MO-001", "stock": 24},
+  {"sku": "BC-MO-002", "stock": 8},
+  {"sku": "BC-ST-010", "stock": 15},
+  {"sku": "BC-ST-011", "stock": 0},
+  {"sku": "BC-RF-200", "stock": 42},
+  {"sku": "BC-RF-201", "stock": 6},
+  {"sku": "BC-KT-300", "stock": 11},
+  {"sku": "BC-KT-301", "stock": 3}
+]

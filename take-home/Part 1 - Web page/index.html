@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harbor &amp; Co.</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#shop">Harbor &amp; Co.</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#shop">Shop</a>
+          <a href="#about">About</a>
+          <a href="#journal">Journal</a>
+        </nav>
+        <p class="cart-count" id="cart-count">0 items</p>
+      </div>
+    </header>
+
+    <main id="shop">
+      <div class="layout">
+        <section class="catalog" aria-labelledby="catalog-heading">
+          <p class="eyebrow">General store</p>
+          <h1 id="catalog-heading">Household goods.</h1>
+          <p class="lede">A small range of items for the home.</p>
+          <div class="product-grid" id="product-grid"></div>
+        </section>
+
+        <aside class="cart" id="cart" aria-labelledby="cart-heading">
+          <h2 id="cart-heading">Cart</h2>
+          <p class="cart-empty" id="cart-empty">Your cart is empty.</p>
+          <ul class="cart-lines" id="cart-lines"></ul>
+          <p class="cart-total">
+            Total <strong id="cart-total">£0.00</strong>
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p id="about">Harbor &amp; Co. is a general household shop.</p>
+      <p id="journal">Items are sold individually, as listed.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
